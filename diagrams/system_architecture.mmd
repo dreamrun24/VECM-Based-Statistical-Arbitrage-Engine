@@ -1,0 +1,12 @@
+flowchart LR
+    A[Async Data Ingestion<br/>yfinance / synthetic / live adapters] --> B[(Structured Store<br/>CSV / Parquet)]
+    B --> C[Research Layer<br/>Rolling Johansen + VECM]
+    C --> D[Signal Engine<br/>z-score, half-life, cooldown]
+    D --> E[Risk Manager<br/>neutrality, limits, drawdown, vol scaling]
+    E --> F[Execution Simulator<br/>spread, slippage, fees, borrow, impact]
+    F --> G[Walk-forward Backtester]
+    G --> H[Evaluation Metrics]
+    G --> I[Reporting and Tear Sheet]
+    C --> J[Breakdown Detector]
+    J --> E
+

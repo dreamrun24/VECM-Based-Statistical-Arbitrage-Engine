@@ -1,0 +1,3 @@
+run,description,total_return,annual_return,annual_vol,sharpe,sortino,max_drawdown,turnover,trade_count
+legacy_before_repair,Captured pre-refactor quick run: permissive signals and inverted spread direction.,-0.20197,-0.04263,0.022642,-1.912559,-0.765409,-0.20197,22.720495,50
+improved_after_repair,"Strict Johansen, half-life, cost-aware entry, cooldown, stop-loss, corrected spread side.",0.072568,0.01362,0.015617,0.874041,0.486726,-0.018595,12.792706,36

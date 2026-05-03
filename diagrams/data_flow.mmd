@@ -1,0 +1,17 @@
+sequenceDiagram
+    participant Data as Market Data
+    participant Store as Local Store
+    participant Research as Rolling Research
+    participant Signal as Signal Engine
+    participant Risk as Risk Manager
+    participant Exec as Execution
+    participant Book as Portfolio Book
+    Data->>Store: clean, align timestamps, persist
+    Store->>Research: past-only training window
+    Research->>Research: Johansen rank, beta, alpha, half-life
+    Research->>Signal: lagged z-score
+    Signal->>Risk: desired spread side
+    Risk->>Exec: dollar-neutral target weights
+    Exec->>Book: fills with costs and impact
+    Book->>Research: next walk-forward date
+

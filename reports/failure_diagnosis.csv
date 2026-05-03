@@ -1,0 +1,6 @@
+issue,evidence,fix
+Spread direction inversion,"Positive spread z-score should short beta, but target construction bought beta.",Risk manager now maps side=+1 to buy spread and side=-1 to short spread.
+Weak relationship filter,"Fallback PCA diagnostic previously set rank=1, allowing trades without Johansen significance.",Fallback is non-tradable; trades require Johansen rank >= 1 at configured critical value.
+Overtrading,Low entry threshold and short cooldown created avoidable churn.,"Entry is +/-2.5, cooldown is 10 business days, minimum hold is 5 business days."
+Cost dominance,Costs consumed spread convergence in many marginal entries.,Open trades require expected profit >= 3x expected execution cost.
+No mean-reversion speed gate,Very fast spreads are noise and very slow spreads tie up capital.,Trades require half-life between 1 and 10 business days.

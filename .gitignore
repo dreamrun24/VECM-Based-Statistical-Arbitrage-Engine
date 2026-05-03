@@ -1,0 +1,45 @@
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.pytest_tmp/
+.tmp/
+pytest-cache-files-*/
+.ipynb_checkpoints/
+
+# Local environments and machine-specific files
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.python-version
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and credentials
+credentials*
+secrets*
+*secret*
+*token*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Logs and temporary outputs
+*.log
+logs/
+tmp/
+temp/
+
+# Keep reproducible sample data, but ignore private/raw/live data drops.
+data/raw/
+data/live/
+data/private/
